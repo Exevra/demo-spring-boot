@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "generatedAt": "2026-08-21T01:57:57.380Z",
+  "command": "mvn -B test",
+  "reports": [
+    "target/surefire-reports/TEST-io.exevra.demo.GreetingControllerTest.xml",
+    "target/surefire-reports/TEST-io.exevra.demo.GreetingFormatterTest.xml"
+  ],
+  "suites": [
+    {
+      "name": "io.exevra.demo.GreetingControllerTest",
+      "executed": 2,
+      "skipped": 0,
+      "testIdsHash": "sha256:1b3b862d18e3efc7ef20745c17056f6c954b143756262d8da94cf5b64381c976",
+      "testIdHashes": [
+        "sha256:92441aefe2d94fdf656d0a839f7a26472fad66646aebadc89f5f45b634fe793d",
+        "sha256:f304102f0b14fe7cf942922c19063c646e25bcf71af28fd65ab6c6e17d268f88"
+      ]
+    },
+    {
+      "name": "io.exevra.demo.GreetingFormatterTest",
+      "executed": 2,
+      "skipped": 0,
+      "testIdsHash": "sha256:393acb62bd77414d2480996ae7b525548febd4f1cb153a15dd7b1b3cfb357f3c",
+      "testIdHashes": [
+        "sha256:680e29da2604d88b5d28914147cf5ba104930a6370c80156a8ee095f4fcb4422",
+        "sha256:9c61fe49322dc537809e520785d8604b7a8b68fd97f057085affd231a2949196"
+      ]
+    }
+  ]
+}

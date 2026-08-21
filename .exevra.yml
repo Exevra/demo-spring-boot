@@ -1,0 +1,12 @@
+version: 1
+baseline: .exevra/baseline.json
+command: mvn -B test
+reports:
+  - target/surefire-reports/TEST-io.exevra.demo.GreetingControllerTest.xml
+  - target/surefire-reports/TEST-io.exevra.demo.GreetingFormatterTest.xml
+policy:
+  default:
+    min_executed: 1
+    max_drop_percent: 0
+    identity: enforce
+    identity_details: counts
