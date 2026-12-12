@@ -64,7 +64,14 @@ Both suites run, Maven reports four passing tests, and Exevra prints `EXEVRA PAS
 
 ## See the difference in CI
 
-The [workflow](.github/workflows/test-execution.yml) on this branch runs Maven and Exevra in separate jobs. This makes the distinction visible: Maven evaluates the selected tests, while Exevra also checks execution evidence against the baseline. The existing broken-discovery branch has its own workflow version; use the local steps above to reproduce its result with Exevra v0.6.1.
+The [workflow](.github/workflows/test-execution.yml) runs Maven and Exevra in separate jobs. In this [actual broken-branch run](https://github.com/Exevra/demo-spring-boot/actions/runs/48967608345), the two jobs reached different conclusions:
+
+| GitHub Actions job | Result | What happened |
+| --- | --- | --- |
+| [Maven tests](https://github.com/Exevra/demo-spring-boot/actions/runs/48967608345/job/150610868707) | **Passed** | The selected tests passed. |
+| [Exevra execution check](https://github.com/Exevra/demo-spring-boot/actions/runs/48967608345/job/150610868900) | **Failed as intended** | The expected formatter suite report was missing. |
+
+Maven evaluates the selected tests. Exevra also checks the fresh execution evidence against the reviewed baseline.
 
 ## Use Exevra in your project
 
